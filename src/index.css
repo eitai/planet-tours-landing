@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/*
+  פלנט טורס — brand tokens.
+  Warm sky blues + ocean teal + sunny sand/coral accents.
+  Tokens defined in @theme become both CSS variables (var(--color-*))
+  and Tailwind utilities (bg-ocean, text-ink, font-heading...).
+*/
+@theme {
+  --font-body: "Heebo", system-ui, -apple-system, sans-serif;
+  --font-heading: "Rubik", "Heebo", system-ui, sans-serif;
+
+  --color-sky: #4fb0e0;
+  --color-sky-deep: #2f8fc4;
+  --color-sky-light: #cdeafb;
+  --color-ocean: #1a9aa8;
+  --color-ocean-deep: #0e7484;
+  --color-sand: #f6d999;
+  --color-sand-deep: #eec377;
+  --color-coral: #ff7a59;
+  --color-coral-deep: #f25c3d;
+  --color-ink: #16425b;
+  --color-ink-soft: #40657d;
+  --color-cream: #fdf9f0;
+  --color-leaf: #5fae6e;
+  --color-whatsapp: #25d366;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+/* --- Lenis smooth-scroll base styles --- */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* --- Hero scroll hint --- */
+.scroll-hint {
+  animation: hint-bob 1.7s ease-in-out infinite;
+}
+@keyframes hint-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(9px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-hint {
+    animation: none;
+  }
+}

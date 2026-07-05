@@ -45,7 +45,15 @@ export default function Footer() {
         <div className="mt-9 border-t border-cream/15 pt-6 text-center text-xs text-cream/55">
           <p>
             © {new Date().getFullYear()} פלנט טורס · אתר תדמית — פרויקט
-            פורטפוליו. כל הפרטים, המחירים וההמלצות בדיוניים.
+            פורטפוליו. כל הפרטים, המחירים וההמלצות בדיוניים ·{" "}
+            <a
+              href="https://www.enmstudio.co.il/?utm_source=planet-tours-demo&utm_medium=footer-credit"
+              target="_blank"
+              rel="noopener"
+              className="text-cream/85 underline decoration-cream/30 underline-offset-4 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream"
+            >
+              נבנה על ידי E&M Studio
+            </a>
           </p>
         </div>
       </div>
